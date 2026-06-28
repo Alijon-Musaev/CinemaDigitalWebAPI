@@ -7,6 +7,8 @@ using SeatsReservationDotNet.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
+//Initial run
+
 // Database — credentials via DB_USERNAME / DB_PASSWORD env vars (matching the Java app)
 var dbConfig = builder.Configuration.GetSection("Database");
 var csBuilder = new NpgsqlConnectionStringBuilder
