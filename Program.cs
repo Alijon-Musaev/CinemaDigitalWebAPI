@@ -6,6 +6,7 @@ using SeatsReservationDotNet.Data;
 using SeatsReservationDotNet.Services;
 
 var builder = WebApplication.CreateBuilder(args);
+var connectionString = builder.Configuration.GetConnectionString("AppDbContext") ?? throw new InvalidOperationException("Connection string 'AppDbContext' not found.");
 
 //Initial run
 
